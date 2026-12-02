@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "商机星图｜区域项目导航"
+display_name_en: "Regional Project Opportunity Navigator"
+short_description: "按地区导航采购意向与招标候选，列明样本和原文，不把首页当区域全貌"
+description: "按用户指定地区查找并导航招标公告与采购意向，按区域、项目主题、阶段、日期和原文整理候选清单与可比信息。默认全国近30天第1页10条；地区接口含义与覆盖限制会明示，区域对比限定于实际样本。分析默认近6个月，不冒充GIS地图、全国市场排名或完整覆盖。"
+default_prompt: "使用 $regional-project-opportunity-navigation 按我关注的地区和行业导航项目商机，默认全国近30天第1页10条，说明地区口径、实际样本和来源；跨区比较不冒充全市场，分析默认近6个月并披露限制。"
+examples_zh:
+  - "找江苏近30天数据中心建设商机，先看第1页，列出项目地区、采购主体、公告阶段、原文和待核验事项。"
+  - "比较四川和重庆近30天医疗设备采购意向，分别说明查询范围、地区口径和样本数量，不推断全市场规模。"
+  - "分析广东近6个月各地区招标线索，区分公告和项目统计口径，说明样本覆盖及金额类型。"
+examples_en:
+  - "Find data-center construction leads in Jiangsu from the past 30 days, starting with page one; show project region, purchaser, notice stage, source and items to verify."
+  - "Compare medical-equipment procurement intentions in Sichuan and Chongqing from the past 30 days. State each query scope, regional definition and sample size without inferring total market size."
+  - "Analyze tender leads by region in Guangdong over the past six months. Distinguish notice and project counts, and disclose sample coverage and amount types."
+interface:
+  display_name: "商机星图｜区域项目导航"
+  short_description: "按地区导航采购意向与招标候选，列明样本和原文，不把首页当区域全貌"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $regional-project-opportunity-navigation 按我关注的地区和行业导航项目商机，默认全国近30天第1页10条，说明地区口径、实际样本和来源；跨区比较不冒充全市场，分析默认近6个月并披露限制。"
